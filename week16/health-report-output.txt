@@ -1,0 +1,61 @@
+WindowsProductName : Windows 10 Pro
+WindowsVersion     : 2009
+OsArchitecture     : 64-bit
+
+AntivirusEnabled          : True
+RealTimeProtectionEnabled : True
+AMRunningMode             : Normal
+
+Name    : Domain
+Enabled : True
+
+Name    : Private
+Enabled : True
+
+Name    : Public
+Enabled : True
+
+
+Name            : DESKTOP-LHJ9KL2\Administrator
+PrincipalSource : Local
+
+Name            : DESKTOP-LHJ9KL2\Wclark
+PrincipalSource : Local
+
+
+
+
+Used :
+Free :
+
+Used :
+Free :
+
+Used :
+Free :
+
+Used :
+Free :
+
+Used :
+Free :
+
+Used :
+Free :
+
+Used :
+Free :
+
+
+
+TimeCreated           LevelDisplayName ProviderName
+-----------           ---------------- ------------
+12/7/2026 10:56:08 AM Error            Service Control Manager
+12/7/2026 10:54:40 AM Error            Microsoft-Windows-Security-SPP
+12/7/2026 10:54:14 AM Error            Microsoft-Windows-Security-SPP
+12/7/2026 10:54:08 AM Error            Microsoft-Windows-Windows Firewall With Advanced Security
+12/7/2026 10:54:08 AM Error            Microsoft-Windows-Windows Firewall With Advanced Security
+
+
+
+.\health-report.ps1 | Out-File health-report-output.txt. Verify with Get-Content health-report-output.txt

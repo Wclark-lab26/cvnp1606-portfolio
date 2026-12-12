@@ -1,0 +1,13 @@
+﻿=== CVNP1606-W16 Evidence Report (Capstone) ===
+Generated : 2026-12-11 16:49:12
+Host      : DESKTOP-LHJ9KL2
+
+[HEALTH-REPORT.PS1]
+
+[HEALTH-REPORT-OUTPUT.TXT]
+
+[TICKET-EVIDENCE FOLDER]
+
+[REQUIRED FILES]
+
+Commit this file (evidence-report.txt) to your GitHub repo under week16-audit-package/.
